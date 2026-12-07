@@ -123,8 +123,6 @@ for a in range(1, 14):
         for c in range(b, 14):
             for d in range(c, 14):
                 for e in range(d, 14):
-                    if a == e:
-                        continue
                     need = {}
                     for r in [a, b, c, d, e]:
                         if r in need:
